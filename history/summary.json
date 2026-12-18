@@ -4,17 +4,17 @@
     "url": "https://www.clir.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.clir.org.ico",
     "slug": "clir",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.17%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.00%",
-    "time": 1319,
-    "timeDay": 166,
-    "timeWeek": 209,
-    "timeMonth": 238,
-    "timeYear": 1387,
+    "time": 1318,
+    "timeDay": 174,
+    "timeWeek": 207,
+    "timeMonth": 236,
+    "timeYear": 1384,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-02-18": 20,
@@ -37,7 +37,7 @@
       "2026-08-13": 44,
       "2026-09-01": 69,
       "2026-09-26": 75,
-      "2026-12-18": 1
+      "2026-12-18": 12
     }
   },
   {
@@ -45,17 +45,17 @@
     "url": "https://www.diglib.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.diglib.org.ico",
     "slug": "dlf",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.18%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.84%",
-    "time": 953,
-    "timeDay": 160,
-    "timeWeek": 169,
-    "timeMonth": 224,
-    "timeYear": 981,
+    "time": 952,
+    "timeDay": 211,
+    "timeWeek": 185,
+    "timeMonth": 226,
+    "timeYear": 979,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-02-18": 20,
@@ -71,7 +71,7 @@
       "2026-08-13": 43,
       "2026-09-01": 62,
       "2026-09-26": 42,
-      "2026-12-18": 1
+      "2026-12-18": 12
     }
   },
   {
@@ -143,17 +143,17 @@
     "url": "https://climate-resiliency.clir.org/",
     "icon": "https://icons.duckduckgo.com/ip3/climate-resiliency.clir.org.ico",
     "slug": "climate-resiliency",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.20%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.85%",
-    "time": 1166,
-    "timeDay": 164,
-    "timeWeek": 186,
-    "timeMonth": 207,
-    "timeYear": 1194,
+    "time": 1165,
+    "timeDay": 217,
+    "timeWeek": 201,
+    "timeMonth": 210,
+    "timeYear": 1192,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-02-18": 20,
@@ -168,7 +168,7 @@
       "2026-05-01": 51,
       "2026-09-01": 59,
       "2026-09-26": 94,
-      "2026-12-18": 1
+      "2026-12-18": 11
     }
   },
   {
@@ -233,17 +233,17 @@
     "url": "https://leadingchangeinstitute.org",
     "icon": "https://icons.duckduckgo.com/ip3/leadingchangeinstitute.org.ico",
     "slug": "leading-change-institute",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.22%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.88%",
-    "time": 978,
-    "timeDay": 101,
-    "timeWeek": 193,
-    "timeMonth": 238,
-    "timeYear": 953,
+    "time": 976,
+    "timeDay": 125,
+    "timeWeek": 191,
+    "timeMonth": 236,
+    "timeYear": 951,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-02-18": 20,
@@ -256,7 +256,7 @@
       "2026-05-01": 86,
       "2026-09-01": 50,
       "2026-09-26": 42,
-      "2026-12-18": 1
+      "2026-12-18": 11
     }
   },
   {
@@ -286,17 +286,17 @@
     "url": "https://www.openrepositories.org/",
     "icon": "https://icons.duckduckgo.com/ip3/www.openrepositories.org.ico",
     "slug": "open-repositories",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.92%",
-    "time": 840,
-    "timeDay": 156,
+    "time": 839,
+    "timeDay": 160,
     "timeWeek": 167,
-    "timeMonth": 245,
-    "timeYear": 906,
+    "timeMonth": 243,
+    "timeYear": 904,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-02-18": 20,
@@ -305,7 +305,7 @@
       "2026-04-28": 54,
       "2026-09-01": 38,
       "2026-09-26": 42,
-      "2026-12-18": 1
+      "2026-12-18": 11
     }
   }
 ]
